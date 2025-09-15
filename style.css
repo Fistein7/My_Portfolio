@@ -1,0 +1,477 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+.container{
+	width: 100%;
+	margin: 0 auto;
+}
+.hero{
+	width: 100%;
+	background-color: #080808;
+	color: #fff;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.header{
+	width: 100%;
+	background-color: #1B1B1B;
+	display:flex;
+	justify-content: space-between;
+	align-items: center;
+	position: fixed;
+	top: 0;
+	height: 60px;
+	padding: 10px 85px;
+}
+
+.header ul{
+	display: flex;
+	gap: 20px;
+	font-size: 110%;
+	}
+	.header ul li{
+		list-style: none;
+		padding: 10px;
+	}
+
+.header ul li a{
+color:#9C9C9C;
+text-decoration: none;
+}
+.header ul li a:hover{
+	color:#08e939;
+}
+.header ul li .active{
+	color:#08e939;
+}
+
+.social-media{
+	display: flex;
+	margin-left: 16px;
+}
+.social-media a img{
+	display: block;
+	margin: 0 16px;
+	cursor: pointer;
+}
+.section1{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+	width: 70%;
+	margin: 7px auto;
+	
+}
+.left_section{
+	width: 60%;
+	line-height: 28px;
+	margin-left: -25px;
+}
+
+.first-heading{
+	margin-left: 11rem;
+	margin-top: 10rem;
+}
+.photo img{
+	border-radius: 50%;
+	width: 250px;
+	height: 250px;
+	display: block;
+	margin-top: -40px;
+}
+
+
+.words{
+	color:#9C9C9C;
+	font-family: sans-serif;
+	margin-left: 0;
+}
+
+.section1-button{
+	margin-top: 3rem;
+	padding: 15px 31px;
+	background-color:#3F8E00;
+	border: 1px solid #62BA1B;
+	color: #fff;
+	cursor: pointer;
+	margin-left: 1rem;
+}
+.icons {
+	display: flex;
+	justify-content: flex-start;
+	gap: 80px;
+	margin-top: 1rem;
+	padding: 20px 0;
+	padding-left: 10rem;
+}
+.icons div{
+	width: 100px;
+	height: 50px;
+	margin-left: 15px;
+	border: 1px solid #1B1B1B;
+	border-radius: 5px;
+	cursor: pointer;
+	padding: 3px 2px;
+}
+.icons div a img{
+	margin:10px auto;
+	display: block;
+	}
+h6{
+margin-top: 55px;
+margin-left: 174px;
+}
+.case-studies{
+	font-family: sans-serif;
+	font-size: 15px;
+	padding-top: 3rem;
+}
+.content_center{
+	max-width: 80%;
+	height: 100vh;
+	margin: 1rem auto;
+}
+.content_center h2{
+	text-align: center;
+	
+}
+.content_center .paragraph-content{
+	width: 40%;
+	margin: 1rem auto;
+}
+.fintech{
+	display: flex;
+	margin-top: 4rem;
+}
+.fintech div{
+	width: 60%;
+	padding-right: 2rem;
+	height: auto;
+}
+
+.fintech-image{
+	display: block;
+	height:auto;
+	margin-right: 0;
+}
+.fintech div .fintech-round-button{
+	display: block;
+	width: 5rem;
+	color: orange;
+	background-color: pink;
+	padding: 0.2rem;
+	border-radius: 0.4rem;
+	margin-top: 2rem;
+	text-align: center;
+}
+.fintech div h3{
+	margin-top: 1rem;
+}
+.fintech div p{
+	margin-top: 1rem;
+	
+}
+
+.fintech-button{
+	display: block;
+	width: 10rem;
+	border: none;
+	padding: 10px 17px;
+	background-color:#f49b0b;
+	color: #fff;
+	cursor: pointer;
+	border-radius: 0.4rem;
+	margin-left: 0.1rem;
+	margin-top: 20px;
+}
+
+.edtech{
+	display: flex;
+	justify-content: space-between;
+	margin-top: 5rem;
+}
+.edtech div{
+	width: 53%;
+	height: auto;
+}
+.edtech-image{
+	margin-left: 0;
+}
+.edtech div h3{
+	margin-top: 1rem;
+}
+.edtech div p{
+	margin-top: 1rem;
+}
+.edtech-round-button{
+	display: block;
+	width: 5rem;
+	padding: 0.2rem;
+	border-radius: 0.4rem;
+	margin-top: 2rem;
+	text-align: center;
+	background-color: cyan;
+	color: blue;
+}
+.edtech-button{
+	background-color: blue;
+	color: white;
+	display: block;
+	width: 10rem;
+	border: none;
+	margin-top: 20px;
+	padding: 10px 17px;
+	cursor: pointer;
+	border-radius: 0.4rem;
+	margin-left: 0.1rem;
+}
+
+
+/* Division for Pharma*/
+.pharma{
+	display: flex;
+	justify-content: space-between;
+	gap: 30px;
+	margin-top: 5rem;
+}
+.pharma-image{
+	display: block;
+	margin-right: 0;
+}
+.pharma div{
+	padding: 3px;
+	
+}
+.pharma div .pharma-round-button{
+	display: block;
+	width: 5rem;
+	color: rgb(8, 121, 8);
+	background-color: rgb(165, 233, 202);
+	padding: 0.2rem;
+	border-radius: 0.4rem;
+	margin: 1rem 0;
+	text-align: center;
+	font-weight: 600;
+}
+.pharma div h3{
+	margin-top: 1rem;
+}
+.pharma div p{
+	margin-top: 1rem;
+	margin-left: -9px;
+}
+.pharma-button{
+	display: block;
+	width: 10rem;
+	border: none;
+	margin-top: 20px;
+	padding: 10px 17px;
+	background-color:#08e939;
+	color: #fff;
+	cursor: pointer;
+	border-radius: 0.4rem;
+	
+}
+.testimonials{
+	background-color: #080808;
+	width: 100%;
+	margin-top: 42rem;
+	color: #d3cfcff1;
+	padding: 5% 12%;
+	line-height: 27px;
+	height: auto;
+}
+.title{
+	font-size: 120%;
+	text-align: center;
+}
+.testimonial-paragraph{
+	text-align: center;
+	margin: 2rem 17rem;
+}
+.holder{
+	width: 100%;
+}
+.row1{
+	display: flex;
+	justify-content: space-between;
+	gap:4rem;
+}
+.row2{
+	display: flex;
+	justify-content: space-between;
+	gap:4rem;
+}
+.flash_cards{
+	width: 50%;
+	border-top: 2px solid #1B1B1B;
+	border-bottom: 2px solid #1B1B1B;
+	border-left: 2px solid #1B1B1B;
+	padding: 10px;
+	border-radius: 5px;
+	font-size: 80%;
+	margin-top: 2rem;
+}
+.flash-image{
+	display: block;
+	width: 40px;
+	height: 40px;
+	margin-top: 5px;
+}
+.image-description{
+	display: flex;
+	align-items: center;
+}
+.image-description p{
+	margin-left: 15px;
+	font-weight: 900;
+}
+.recent_work{
+	width: 100%;
+	height: 100vh;
+	padding-top: 3rem;
+}
+
+.recent_work h3,p{
+	text-align: center;
+}
+.recent_work-paragraph{
+	width: 30%;
+	margin: 1rem auto;
+}
+.recent_work h3{
+	padding-top: 15px;
+}
+.recent_work-container{
+	display: flex;
+	justify-content: flex-start;
+	gap: 20px;
+	max-width: 70%;
+	margin: 0 auto;
+}
+
+.recent_work-card img{
+	display: block;
+	height: 300px;
+}
+.recent_work-sub_heading{
+	font-weight: 700;
+	margin: 12px 0 7px -1px;
+}
+.recent_work-card-paragraph{
+	margin: 0 0 5px -14px;
+}
+
+.recent_work-card .recent_work-button{
+	background-color:#08e939;
+	padding: 10px 17px;
+	color: #fff;
+	border: none;
+	
+}
+
+.get_in_touch{
+	width: 100%;
+	height: 100vh;
+	background-color: #080808;
+	color: #9C9C9C;
+	font-size: 110%;
+	padding: 4rem 4rem 3rem 3rem;
+	margin-top: 40px;
+}
+.fom_paragraph{
+	width: 70%;
+	margin: 1rem auto;
+}
+.entry{
+	display: block;
+	width: 80%;
+	background-color: #f0eeee;
+}
+.entry-text{
+	height: 2rem;
+	padding-left: 1rem;
+	outline: none;
+	border-radius: 5px;
+	margin-top: 0.5rem;
+}
+#message{
+	margin-top: 1rem;
+	outline: none;
+	border-radius: 5px;
+}
+.form_to_fill{
+	width: 60%;
+	margin: 1rem auto;
+}
+.submit_button{
+	background-color: #08e939;
+	padding: 10px 30px;
+	margin-top: 1rem;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+}
+.form_heading{
+	text-align: center;
+	font-size: 120%;
+}
+.footer{
+	width: 100%;
+	background-color: #1B1B1B;
+	margin: 0 auto;
+	padding: 1rem 0;
+	color: #d3cfcff1;
+}
+.display{
+	display: block;
+	height: 50px;
+	width:60%;
+}
+.alert{
+	display: none;
+	color:rgb(0, 255, 60);
+	text-align: center;
+}
+@media only screen and (max-width:768px){
+	.container{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	border: 2px solid red;
+	}
+	.header{
+		display: block;
+	}
+	.header ul{
+		flex-direction: column;
+		position: absolute;
+		top: 60px;
+		left: 0;
+		right: 0;
+		background-color: #1B1B1B;
+		text-align: center;
+	}
+	.social-media{
+		width: 100%;
+		margin-left: 0;
+		display: block;
+		position: absolute;
+		top: 340px;
+		left: 0;
+		background-color: #1B1B1B;
+		padding-left: 9rem;
+	}
+	.social-media a img{
+		margin-bottom: 20px;
+	}
+	.first-heading{
+		margin-top: 25rem;
+		margin-left: 7rem;
+	}
+}
